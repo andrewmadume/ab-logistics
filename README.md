@@ -32,13 +32,13 @@ The Vite base is `/ab-logistics/`. React Router uses hash routes so GitHub Pages
 
 ## Content management
 
-Edit `src/data.ts` for contact details, services, destination records, fleet categories and verified vehicles. `src/map-data.json` contains locally generated country outlines. Country availability belongs in `destinations`; use `active` to open/close enquiries and `confirmed` only after operating routes are verified. No admin credentials or private operational information are exposed.
+Edit `src/data.ts` for contact details, services, destination records, fleet categories and verified vehicles. `src/map-data.json` contains locally generated country outlines. Country availability belongs in `destinations`; use `visible` to show/hide countries, `active` to label current availability, and `confirmed` only after operating routes are verified. No admin credentials or private operational information are exposed.
 
 The initial version is a static frontend, not an authenticated CMS. Future administration needs secure authentication, role-based access, server validation and private database storage. Suggested modules: enquiry management, fleet, routes, content and dashboard summaries.
 
 ### Facts required from the operator
 
-Before enabling customer communications, supply verified telephone, WhatsApp, email, street address, business hours and social profiles in `settings`. Before publishing fleet profiles, supply authorised photographs, category, cargo suitability, verified capacity/trailer details and availability. Never publish sensitive registrations or internal operations data. Regional cities/corridors and availability must be verified. No invented testimonials, history, statistics, certifications or guarantees are included.
+Before enabling customer communications, supply verified telephone, WhatsApp, email, street address, business hours and social profiles in `settings`. Before publishing fleet profiles, supply authorised photographs, category, cargo suitability, verified capacity/trailer details and availability. Never publish sensitive registrations or internal operations data. Regional cities/corridors and availability must be verified. No invented testimonials, history, statistics, certifications or guarantees are included. Add approved, genuine customer feedback to `testimonials` to enable the customer testimonial carousel. It stays hidden until real feedback is supplied.
 
 ### Enquiry backend integration
 

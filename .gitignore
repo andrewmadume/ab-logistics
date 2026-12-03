@@ -10,3 +10,5 @@ freight.cjs
 update-package.cjs
 finalize-assets.cjs
 work-map.json
+fix-accessibility.cjs
+polish.cjs
