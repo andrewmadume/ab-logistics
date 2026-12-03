@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env*
+!.env.example
+fetch-assets.cjs
+retry.cjs
+prepare.cjs
+freight.cjs
+update-package.cjs
+finalize-assets.cjs
+work-map.json
